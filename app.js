@@ -1,6 +1,26 @@
 // Apps Data for Sana Shahroz Sarah
 const appsData = [
   {
+    "id": "audioextractor",
+    "title": "Video to Audio Converter",
+    "package": "com.play.audioextractor",
+    "category": "productivity",
+    "shortDesc": "Convert videos to MP3, M4A & WAV. Extract audio quickly with ease!",
+    "longDesc": "Video to Audio Converter – Extract MP3, M4A & WAV\n\nLooking for a simple and fast Video to Audio Converter? Convert your favourite videos into audio files with ease! Video to Audio Converter lets you extract audio from video files and save it in popular audio formats, including MP3, M4A and WAV.\n\nWhether you want to convert MP4 to MP3, extract background music, save audio from video clips or create audio files for offline listening, this app makes the process simple and convenient.\n\nKEY FEATURES\n\n1. Video to MP3 Converter\n• Convert video files into high-quality MP3 audio.\n• Extract audio from your favourite video clips.\n• Save MP3 files for convenient playback.\n\n2. Multiple Audio Formats\nChoose your preferred audio output format:\n• MP3 – Popular audio format with broad compatibility.\n• M4A – Efficient audio format for everyday listening.\n• WAV – Uncompressed audio format for audio workflows.\n\n3. Supports Multiple Video Formats\n\nExtract audio from various video formats, including:\n• MP4\n• MKV\n• MOV\n• WEBM\n• AVI\n• 3GP\n\n4. Audio Preview and Playback\n• Preview extracted audio directly in the app.\n• Play and pause audio whenever you want.\n• Navigate through audio using the timeline.\n• Listen before sharing your converted files.\n\n5. Simple and Easy to Use\n• Select a video from your device.\n• Choose your preferred audio format.\n• Extract audio with a simple conversion process.\n• Access your converted audio files easily.\n\n6. Audio File Sharing\nShare your extracted audio files using your favourite apps. Easily access your audio files whenever you need them.\n\n7. Offline Audio Conversion\nConvert videos into audio directly on your device. No video upload to an online conversion service is required.\n\nWHY CHOOSE VIDEO TO AUDIO CONVERTER?\n\n• Easy-to-use interface.\n• MP4 to MP3 conversion.\n• Video to MP3 and audio extraction.\n• MP3, M4A and WAV output formats.\n• Supports multiple video file formats.\n• Built-in audio preview and playback.\n• Convenient audio file sharing.\n• On-device video to audio conversion.\n\nSUPPORTED CONVERSIONS\n\n• MP4 to MP3\n• MP4 to M4A\n• MP4 to WAV\n• MKV to MP3\n• MOV to MP3\n• WEBM to MP3\n• AVI to MP3\n• 3GP to MP3\n\nPERFECT FOR EVERYDAY AUDIO EXTRACTION\n\nUse Video to Audio Converter to extract music, audio clips, voice recordings and other audio content from your video files. Convert videos into audio formats that suit your listening and sharing needs.\n\nWhether you need an MP3 converter, MP4 to MP3 converter, video audio extractor or simple audio extraction tool, this app brings these features together in one convenient application.\n\nDownload Video to Audio Converter today and enjoy a simple way to extract audio from your videos!\n\nVideo to Audio Converter – Your simple video to MP3 and audio extraction tool.",
+    "features": [
+      "100% offline & private with zero data collected",
+      "Essential all-in-one document and file productivity tools",
+      "Fast, lightweight processing with intuitive UI",
+      "Clean, modern design built for maximum efficiency"
+    ],
+    "badge": "Tools",
+    "playStoreUrl": "https://play.google.com/store/apps/details?id=com.play.audioextractor",
+    "color": "from-blue-600 to-indigo-700",
+    "iconUrl": "https://play-lh.googleusercontent.com/LNfLlyJ0MCo858VitL4TNVEHpWqtB9vHPhM_2ExbdNV0W8S2aWhQ05mUX6NSv6XK_SwHhR_m2YENvUGKgcld=s180-rw",
+    "featureGraphicUrl": "https://play-lh.googleusercontent.com/oW4RvJgNiEnxWvv_ggb-prgsWcgyiQoVe5DSI58pmhtqT2tS8rJNY-d8CeEvFZPk40J5hAC0cK59c9jevkHxyg=w832-h470-rw",
+    "screenshots": []
+  },
+  {
     "id": "drink-water-reminder",
     "title": "Water Reminder & Tracker",
     "package": "com.health.drink_water_reminder",
@@ -1443,7 +1463,7 @@ document.addEventListener("DOMContentLoaded", () => {
   function animateLiveAppsCounter() {
     const counterElements = document.querySelectorAll("#live-apps-counter, #stat-apps-counter, .stat-apps");
     if (!counterElements || counterElements.length === 0) return;
-    const targetValue = appsData.length || 45;
+    const targetValue = appsData.length || 47;
     const duration = 2800;
     const startTime = performance.now();
 
