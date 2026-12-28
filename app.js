@@ -1,6 +1,46 @@
 // Apps Data for Sana Shahroz Sarah
 const appsData = [
   {
+    "id": "neonairhockey",
+    "title": "Neon Air Hockey: 2 Player Game",
+    "package": "com.play.neonairhockey",
+    "category": "arcade",
+    "shortDesc": "Fast-paced neon air hockey! Battle smart AI or friends in 2-player local mode.",
+    "longDesc": "Neon Air Hockey brings fast-paced tabletop air hockey to Android with smooth 60fps arcade physics, 2 player local multiplayer, and responsive VS AI matches. Designed for crisp OLED screens and instant pick-up-and-play action, this offline air hockey game lets you challenge a friend on one device or test your reflexes against smart computer opponents—no Wi-Fi or account required.\n\nWHY PLAYERS ENJOY NEON AIR HOCKEY\n\n• Classic 2 Player & Offline Air Hockey Action\nEnjoy real-time 2 player air hockey on a single screen with simultaneous multi-touch controls. Challenge friends face-to-face anywhere, or switch to solo mode whenever you want a quick offline arcade match.\n\n• Smart VS AI Mode (Easy, Medium, Hard)\nPractice bank shots and defense against three adaptive AI difficulty levels. Start on Easy to warm up your striker control, climb through Medium, or push your reaction speed on Hard.\n\n• Precision 60fps Arcade Physics & Reactive Goal Nets\nEvery strike, wall ricochet, and puck deflection is powered by sub-stepped collision physics for accurate tabletop feel—complete with neon spark bursts and flexible X-mesh goal nets that ripple when you score.\n\n• Custom Neon Rink & Glow Colors\nPersonalize your glow hockey table anytime. Use the full-spectrum HSV color picker with a live mini-rink preview to customize Player 1, Player 2, and Puck neon colors to match your style.\n\n• Flexible Match Score Targets (3 to 15 Points)\nPlay rapid 3-point duels or longer 15-point championship rounds—adjust the winning score directly on the main menu before each match.\n\n• Procedural Sound Effects & Haptic Feedback\nHear crisp paddle hits and goal cues alongside optional tactile vibration feedback, with quick toggles in Settings for silent or full-sensory play.\n\n• Lightweight, OLED-Black Visuals & Zero Sign-In\nPure black backgrounds make glowing neon strikers and fast-moving pucks easy to track while keeping controls clean and distraction-free. All your theme, difficulty, and audio preferences stay saved locally on your device.\n\nDEVELOPER & SUPPORT\nDeveloper: Rahamthullah Syed\nWebsite: https://rahamthullahsyed.github.io\nSupport Email: sanashahrozsarah@gmail.com",
+    "features": [
+      "Intuitive arcade mechanics with smooth controls",
+      "Modern visual styling with dynamic feedback",
+      "Comprehensive feature set designed for seamless usability",
+      "Full offline support with zero interruption"
+    ],
+    "badge": "New",
+    "playStoreUrl": "https://play.google.com/store/apps/details?id=com.play.neonairhockey",
+    "color": "from-blue-600 to-indigo-700",
+    "iconUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphZuZ2F5Kk-3qxDLEvPpxmaBBcriGyioBRfGa1xf51XqsaIUNaKbFGrk4GuDR_ySGVPBXTA116icjBetIxomxzgjHSyw7g=s180-rw",
+    "featureGraphicUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphYCQHLm0Ag1k429uPhcF-GVmPLO--kQfi36VorBQ4kb8O2VycfX1usj0YSzQyAM4ekSDXPjE27Bi6cH-2s8aQZcWbkZrUE=w832-h470-rw",
+    "screenshots": []
+  },
+  {
+    "id": "goalx",
+    "title": "Goal X: Number Math Puzzle",
+    "package": "com.play.goalx",
+    "category": "puzzle",
+    "shortDesc": "Connect numbers, match targets and sharpen your mind with exciting math puzzles.",
+    "longDesc": "**Goal X: Number Math Puzzle – Connect, Calculate & Conquer!**\n\nChallenge your brain with Goal X, an exciting number puzzle game that combines mental arithmetic, logical thinking, number matching and strategic planning. Connect number tiles, calculate their sum and match the target numbers on the Goal Board to complete each round.\n\nSimple to learn but challenging to master, Goal X transforms everyday mathematics into an entertaining puzzle-solving experience. Whether you enjoy number games, logic puzzles, brain teasers or mathematical challenges, Goal X offers something new with every round.\n\n**HOW TO PLAY**\n\n• Connect two or more adjacent number tiles horizontally or vertically.\n• Calculate the sum of the selected numbers.\n• Match the sum with any remaining target number on the Goal Board.\n• Clear the matching number tiles and their corresponding target.\n• Complete all target numbers within the available moves.\n• Earn stars and progress to the next round.\n\nThink carefully before making each move. Every number matters, and every move brings you closer to your goal!\n\n**EXCITING GAME FEATURES**\n\n**● Endless Number Puzzles**\nEnjoy dynamically generated mathematical puzzles across successive rounds and discover new number combinations.\n\n**● Four Different Grid Sizes**\nChoose your preferred puzzle board:\n• 4×4 – Compact number challenges.\n• 5×5 – Balanced puzzle experience.\n• 6×6 – Advanced logical challenges.\n• 7×7 – Bigger and more challenging puzzles.\n\n**● Customisable Number Ranges**\nPersonalise your mathematical challenge by selecting from:\n• 0–9\n• 0–50\n• 0–99\n• Custom number range\n\nPractise simple addition or challenge yourself with larger numbers.\n\n**● Intelligent Hint System**\nHaving difficulty finding the right combination? Use the built-in hint system to discover possible number connections and matching targets.\n\n**● Smart Helper Tiles**\nWhen suitable number combinations are unavailable, the intelligent puzzle system automatically introduces helper tiles to help you continue your challenge.\n\n**● Undo & Reset**\nMade a wrong move? Undo your previous action or reset the current puzzle to explore a different strategy.\n\n**● Star Ratings & Personal Records**\nComplete puzzles efficiently, earn up to three stars, improve your performance and challenge yourself to reach higher rounds.\n\n**● Automatic Progress Saving**\nYour game progress is saved locally on your device, allowing you to resume your unfinished puzzles whenever you return.\n\n**● Colourful & Engaging Design**\nEnjoy vibrant number tiles, smooth animations, interactive visual effects and a clean, intuitive gaming interface.\n\n**● Sound & Haptic Feedback**\nCustomise your gaming experience by enabling or disabling sound effects and vibration feedback.\n\n**● Offline Number Puzzle Game**\nEnjoy the core gameplay anytime, anywhere, without an active internet connection. Internet connectivity may be required for advertisements.\n\n**EXERCISE YOUR BRAIN WHILE HAVING FUN**\n\nGoal X offers an enjoyable way to practise and challenge your:\n\n• Mental arithmetic\n• Addition and calculation skills\n• Logical thinking\n• Problem-solving abilities\n• Numerical reasoning\n• Concentration and attention\n• Strategic planning\n\n**WHO CAN ENJOY GOAL X?**\n\n• Number puzzle enthusiasts\n• Mathematics lovers\n• Logic and strategy game players\n• Fans of number matching games\n• Anyone looking for an engaging mental challenge\n\nWhether you have a few minutes to spare or want to immerse yourself in a longer puzzle-solving session, Goal X provides an engaging mathematical experience.\n\nForget ordinary number puzzles. Explore a unique combination of number linking, target matching and strategic puzzle solving.\n\nCan you clear every target, complete every challenge and achieve your highest round?\n\nDownload Goal X: Number Math Puzzle and begin your mathematical adventure today!\n\n**Connect the Numbers. Match the Targets. Achieve Your Goal X!**",
+    "features": [
+      "Timeless classic puzzle mechanics with rewarding clears",
+      "Chunky, colorful visuals with tactile visual feedback",
+      "Smooth offline gameplay with no interruptions",
+      "Progressive challenges to beat your personal best"
+    ],
+    "badge": "New",
+    "playStoreUrl": "https://play.google.com/store/apps/details?id=com.play.goalx",
+    "color": "from-amber-500 to-orange-700",
+    "iconUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphYA3S3nGe1EJDIkEBkJx23w5rR2IJRw111I2GlJZv7BiUu7VuQeLvY5vtfcI1jL0CSh2D9xt5SM_8OWfYj9rsAffLbpsM4=s180-rw",
+    "featureGraphicUrl": "https://play-lh.googleusercontent.com/pcsb/AEecpha5mTLXZm4NwJebgBL6Zb_5fImB3oStZEC1OGH1bc3i2i-3pSRIZv9rUX2k3jCu_MMOribfJ36BzHgbNpGLLiN3MU0rhlU=w832-h470-rw",
+    "screenshots": []
+  },
+  {
     "id": "audioextractor",
     "title": "Video to Audio Converter",
     "package": "com.play.audioextractor",
@@ -1463,7 +1503,7 @@ document.addEventListener("DOMContentLoaded", () => {
   function animateLiveAppsCounter() {
     const counterElements = document.querySelectorAll("#live-apps-counter, #stat-apps-counter, .stat-apps");
     if (!counterElements || counterElements.length === 0) return;
-    const targetValue = appsData.length || 47;
+    const targetValue = appsData.length || 48;
     const duration = 2800;
     const startTime = performance.now();
 
